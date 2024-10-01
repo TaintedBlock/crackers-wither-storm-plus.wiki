@@ -44,6 +44,12 @@ Here's what the recipe should look like.
 
 ![image](https://github.com/user-attachments/assets/46deb216-4516-4209-82f5-2cfcb66ec077)
 
+### Flesh Sword
+The Flesh Sword requires 2 Tainted Dust, 2 Tainted Flesh Block, 1 Diamond Sword, 1 Infected Flesh Block and an activated Withered Beacon.
+
+Here's what the recipe should look like.
+
+![image](https://github.com/user-attachments/assets/d47cce80-df43-4942-884e-321deb24bf38)
 
 
 
