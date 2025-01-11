@@ -21,9 +21,9 @@ or
 ## Command Star Armor
 Below is a screenshot of how to craft the entire set.
 
-![image](https://github.com/user-attachments/assets/dcdf2214-aa96-411e-a12b-4af766056ba6) 
+![image](https://github.com/user-attachments/assets/dcdf2214-aa96-411e-a12b-4af766056ba6)
 ![image](https://github.com/user-attachments/assets/a7dc88ab-f3b3-49fc-bbf5-f073a0e94b73)
-![image](https://github.com/user-attachments/assets/8a10a59a-ae5f-4d9e-a49b-b16f42a3a972) 
+![image](https://github.com/user-attachments/assets/8a10a59a-ae5f-4d9e-a49b-b16f42a3a972)
 ![image](https://github.com/user-attachments/assets/9cadd9c9-924c-4707-9738-c2545d5877be)
 
 
