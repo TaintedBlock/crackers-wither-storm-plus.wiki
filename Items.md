@@ -8,6 +8,12 @@ Below are screenshots of both ways to make Netherite Command Block items. These 
 ![image](https://github.com/user-attachments/assets/e326be9c-829c-4dd9-8b26-176b4a87b55c)
 
 
+## Command Star Pieces
+Below is how to craft the Command Star Pieces
+
+![image](https://github.com/user-attachments/assets/5d7b3f07-61d1-42dd-accd-a00dd0f0223f)
+
+
 ## Command Star Sword
 Below is a screenshot of how close the required items need to be for the Command Star Sword to be crafted.
 
