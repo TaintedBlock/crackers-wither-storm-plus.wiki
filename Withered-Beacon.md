@@ -22,11 +22,19 @@ Here's what the recipe should look like.
 
 ## Summoning an Infection Generator
 This is a Cracker's Wither Storm Plus-only feature. The Infection Generator will infect the ground around the beacon in rapid succession.
-The Infection Generator requires 5 Tainted Dust, 1 Wither Rose, 1 Infected Flesh Block, 1 Chorus Fruit, and an Activated Withered Beacon. (Lapis under it)
+The Infection Generator requires 5 Tainted Dust, 1 Wither Rose, 1 Infected Flesh Block, 1 Chorus Fruit, and an Activated Withered Beacon. 
 
 Here's what the recipe should look like
 
 ![image](https://github.com/user-attachments/assets/d6270fdd-9463-40ab-b1e7-cc5fbeca1677)
+
+
+## Summoning the Purple Diamond
+This is a Cracker's Wither Storm Plus-only feature. The Purple Diamond is a infinitely lasting entity that can only be destroyed when the Withered Beacon under it is broken. It will infect everything around it at an infinite distance, and can also spawn any sickened mob. Even a weak Withered Symbiont has a chance to spawn. The Purple Diamond requires 4 Tainted Dust, 1 Withered Phlegm Block, 1 Nether Star, and a Withered Beacon with at least all 4 Support Beacons
+
+Here's what the recipe should look like
+
+![image](https://github.com/user-attachments/assets/0899845b-2972-4058-bbae-6fc5d8128dde)
 
 
 ## Summoning items
