@@ -64,6 +64,32 @@ The Withered Beacon can also resummon the Wither Storm. However, unlike CWSM's s
 
 
 ### The Resummoned Wither Storm
+The Resummoned Wither Storm is an upgraded version of the Wither Storm, with pretty much all of its abilities buffed. The Wither Storm also has gained the ability to infect the surrounding area and taint it. 
+
+![2025-01-11_21 56 44](https://github.com/user-attachments/assets/7c9dbd72-b8a1-4cae-8b67-1f875b866362)
+
+The Wither Storm can now only summon Withered Symbionts when it is doing its 'Mass Infection' ability, where a loud sound will play at a large range before ending in the Wither Storm infecting a large area around it in rapid succession.
+
+
+### The Resummoned Wither Storm Fight
+The Wither Storm will take the Formdidibomb as usual, but this time- it's a bit different. The Wither Storm isn't going down as easily this time, and is now using the Formidibomb against you in an effort to kill you. 
+![2025-01-11_22 14 27](https://github.com/user-attachments/assets/c4142bc2-8f06-4d80-a20b-ee9bb60bbee7)
+
+The Resummoned battle begins, a challenging battle on its own, but winnable in the end. The Wither Storm is stronger, but it isn't undefeatable. The end goal is to now defeat it from the outside since you cannot kill it from the inside.
+![2025-01-11_22 15 08](https://github.com/user-attachments/assets/247bb933-3130-4157-9cde-fba11f162a7e)
+
+
+### The True Finale
+The Wither Storm isn't done yet, even though it fled after the first outside battle, the Wither Storm has now returned and even more powerful than before. Along with its new abilities, it also has new ways of defending itself and taking over the world you fight so hard for. The true final battle begins, the battle that decides the fate of everything or the total destruction of the Wither Storm and its Command Block.
+
+![2025-01-11_22 23 28](https://github.com/user-attachments/assets/79acf7fe-0545-4645-8a89-a5b563eddfc8)
+
+
+### True Peace
+After finally defeating the Wither Storm, you are left with the Super Withered Nether Star. A star that can do even more than the normal Withered Nether Star can do. A powerful reward for ruining the world you once saved.
+
+![2025-01-11_22 31 25](https://github.com/user-attachments/assets/74343be5-2903-4ebf-a028-77118b227a71)
+
 
 
 
