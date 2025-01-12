@@ -1,5 +1,8 @@
 This page is supposed to help people with special items in the datapack.
 
+*All of these items can also be obtained through commands!*
+Command: **/loot give @s loot cwsplus:loot/(item name)**
+
 ## Netherite Command Block Weapons
 Below are screenshots of both ways to make Netherite Command Block items. These weapons or tools themselves CANNOT be enchanted when crafted, as it will not work. (This is a datapack issue I can not fix as of now.)
 
