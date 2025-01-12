@@ -1,4 +1,4 @@
-## A quick rundown of Cracker's Wither Storm Plus's gameplay, and its features!
+## A quick rundown of Cracker's Wither Storm Plus's gameplay, and some of its features!
 
 ### The Beginning
 Cracker's Wither Storm Plus is purely a pack meant to enhance and harden the CWSM experience. Giving the player a new challenge and a tougher experience overall. 
