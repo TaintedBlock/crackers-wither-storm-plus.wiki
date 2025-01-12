@@ -72,7 +72,7 @@ The Wither Storm can now only summon Withered Symbionts when it is doing its 'Ma
 
 
 ### The Resummoned Wither Storm Fight
-The Wither Storm will take the Formdidibomb as usual, but this time- it's a bit different. The Wither Storm isn't going down as easily this time, and is now using the Formidibomb against you in an effort to kill you. 
+The Wither Storm will take the Formdidibomb as usual, but this time- it's a bit different. The Wither Storm isn't going down as easily this time, it has multiple stages the lower in health it gets and is now using the Formidibomb's power against you in an effort to kill you.  
 ![2025-01-11_22 14 27](https://github.com/user-attachments/assets/c4142bc2-8f06-4d80-a20b-ee9bb60bbee7)
 
 The Resummoned battle begins, a challenging battle on its own, but winnable in the end. The Wither Storm is stronger, but it isn't undefeatable. The end goal is to now defeat it from the outside since you cannot kill it from the inside.
