@@ -7,4 +7,4 @@ _(Final Fight timer can either be extended or shortened)._
 
 _(Final Fight timer will be set to almost instantly bring back the Final Fight Wither Storm)._
 
-**/function cwsplus:storm/resummoned/instant_finalfight **
+**/function cwsplus:storm/resummoned/instant_finalfight**
