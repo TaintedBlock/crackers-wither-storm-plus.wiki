@@ -10,13 +10,15 @@ The start of Plus is overall similar to normal CWSM. Of course, it is only simil
 Plus gives the Wither Storm various abilities to counter what would usually be safe-spaces for the player. The most deadly ability it has is teleportation. 
 The Wither Storm can only teleport in specific situations. 
 
-1. When the player changes to a different dimension that isn't the Nether (currently only a few modded dimensions are compatible with Plus's teleportation, such as Twilight Forest, Ad Astra, Blue Skies, and The Aether.)
+1. When the player changes to a different dimension that isn't the Nether or Bowels (currently only a few modded dimensions are compatible with Plus's teleportation, such as Twilight Forest, Ad Astra, Blue Skies, and The Aether.)
 
-2. When the player gets too far away (over 7k blocks)
+2. When the player gets too far away (over 7k blocks).
 
-3. When the player continuously to hop distances away from the Storm using Nether portals
+3. When the player continuously to hop distances away from the Storm using Nether portals.
 
-4. When the player stays over 4k blocks away from the Wither Storm for a long period of time
+4. When the player stays over 4k+ blocks away from the Wither Storm for a long period of time.
+
+5. If you've stayed in the Nether longer than the 3rd anger level, eventually it will move to a 4th where when you get out the Nether, it can teleport to you if you're 1300k+ blocks out.
 
 Teleportation isn't the only thing however, the Wither Storm can also dig down with the use of its flaming skull attacks into caves if you're below Y-level 30. Be careful of where you stay, because it may not be too safe if the Wither Storm is around! Along with teleportation and digging, the Wither Storm will get angrier the longer you camp in the Nether. In response, it will summon sickened mobs around you after about 45 minutes of being in the Nether. If you continue to stay, the sickened mobs the Wither Storm spawns will get stronger and spawn more frequently. 
 
